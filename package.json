@@ -1,0 +1,10 @@
+{
+  "name": "rakans-cinema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rakan's Cinema — movie recommendations tailored to your taste",
+  "scripts": {
+    "dev": "npx serve public",
+    "build": "echo \"No build step needed — static site\" && exit 0"
+  }
+}
